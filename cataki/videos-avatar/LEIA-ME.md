@@ -24,3 +24,4 @@ A sessão das redes sociais pega os vídeos desta pasta para publicar. Cada víd
 | Pasta | Assunto | Situação |
 |---|---|---|
 | `02-sem-cadastro-loja-favorita/` | O que é o Cataki, sem cadastro, todas as lojas, loja favorita | ⛔ **AGUARDANDO**: não publicar ainda (ver o LEIA-ME da pasta) |
+| `03-natal-presentes/` | Natal: programe seus presentes, aviso no WhatsApp, lojas e ofertas | ✅ **LIBERADO** para dezembro, até 25/12 |
