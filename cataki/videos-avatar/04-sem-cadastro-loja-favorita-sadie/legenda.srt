@@ -1,0 +1,35 @@
+1
+00:00:00,300 --> 00:00:03,400
+Sabia que pra comprar pelo Cataki você não precisa criar conta?
+
+2
+00:00:03,670 --> 00:00:06,400
+Compra direto no site... ou em qualquer rede social.
+
+3
+00:00:06,740 --> 00:00:07,850
+Até no Telegram!
+
+4
+00:00:07,890 --> 00:00:09,950
+Não achou o seu produto? Sem problema.
+
+5
+00:00:10,230 --> 00:00:11,950
+Escolhe a sua loja favorita,
+
+6
+00:00:12,070 --> 00:00:13,250
+toca no botão...
+
+7
+00:00:13,300 --> 00:00:15,200
+e pronto: você compra direto nela.
+
+8
+00:00:15,740 --> 00:00:17,000
+E na próxima vez,
+
+9
+00:00:17,060 --> 00:00:19,400
+o Cataki já vai estar acompanhando o preço pra você.
