@@ -25,3 +25,18 @@ Cada gibi tem a própria pasta, com os quadros `01.png` a `07.png`, o `video.mp4
 | 9 | O Caso da Comunidade | `09-caso-da-comunidade/` | terça, 24/11/2026 |
 | 10 | O Caso da Véspera | `10-caso-da-vespera/` | quinta, 26/11/2026 |
 | 11 | O Grande Caso da Black Friday | `11-grande-caso-da-black-friday/` | SEXTA, 27/11/2026 (dia da Black Friday) |
+
+
+## Série de Natal 2026
+
+🔴 **Terça e sábado, com a grande final na véspera (quinta 24/12).** Nos outros dias sai um cartaz de `cataki/cartazes/2026-12/` (ver o LEIA-ME de lá).
+
+| Nº | Título | Pasta | Publicar em |
+|---|---|---|---|
+| Natal 1 | O Caso do Amigo Secreto | `natal-01-caso-do-amigo-secreto/` | sábado, 05/12/2026 |
+| Natal 2 | O Caso da Lista do Papai Noel | `natal-02-caso-da-lista-do-papai-noel/` | terça, 08/12/2026 |
+| Natal 3 | O Caso do Presente do Tá | `natal-03-caso-do-presente-do-ta/` | sábado, 12/12/2026 |
+| Natal 4 | O Caso da Árvore Apagada | `natal-04-caso-da-arvore-apagada/` | terça, 15/12/2026 |
+| Natal 5 | O Caso das Redes de Natal | `natal-05-caso-das-redes-de-natal/` | sábado, 19/12/2026 |
+| Natal 6 | O Caso da Última Hora | `natal-06-caso-da-ultima-hora/` | terça, 22/12/2026 |
+| Natal 7 | O Grande Caso de Natal (grande final) | `natal-07-grande-caso-de-natal/` | QUINTA, 24/12/2026 (véspera de Natal) |
