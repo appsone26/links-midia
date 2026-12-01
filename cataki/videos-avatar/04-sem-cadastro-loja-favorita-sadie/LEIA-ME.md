@@ -1,8 +1,6 @@
 # Vídeo com avatar 04: "Sabia que pra comprar pelo Cataki você não precisa criar conta?" (sem cadastro e loja favorita, Sadie)
 
-> ⛔ **NÃO PUBLICAR AINDA.** Perto do fim, a avatar diz: "na próxima vez, o Cataki já vai estar acompanhando o preço pra você".
-> Essa função ainda está sendo construída: o que for comprado na loja favorita pelo Cataki passa a entrar no catálogo. É a mesma trava do vídeo 02.
-> Só publicar depois que o Edgard avisar que ela está no ar.
+> ✅ **LIBERADO pelo Edgard em 01/12/2026** (a trava antiga foi retirada). Agendado no Metricool para 01/12 às 07:05 (Reel) e 07:07 (Story).
 
 - **Vídeo:** [video.mp4](https://raw.githubusercontent.com/appsone26/links-midia/main/cataki/videos-avatar/04-sem-cadastro-loja-favorita-sadie/video.mp4). Vertical, 1080x1920, 26 s, com áudio.
 - **Capa:** [capa.jpg](https://raw.githubusercontent.com/appsone26/links-midia/main/cataki/videos-avatar/04-sem-cadastro-loja-favorita-sadie/capa.jpg)

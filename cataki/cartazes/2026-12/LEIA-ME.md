@@ -12,7 +12,7 @@
 
 | Dia | Peça | Arquivos | Legenda / pasta |
 |---|---|---|---|
-| ter 01/12 | **Vídeo de Natal da Sadie** (avatar) | já agendado no Metricool para 18h (Instagram, Facebook e TikTok) | `cataki/videos-avatar/03-natal-presentes/` |
+| ter 01/12 | **Vídeos da Sadie (avatar)**: Natal e Sem cadastro | agendados no Metricool para 07:00 (Natal, Reel IG+FB+TikTok), 07:02 (Story), 07:05 (Sem cadastro, Reel IG+FB+TikTok) e 07:07 (Story) | `cataki/videos-avatar/03-natal-presentes/` e `04-sem-cadastro-loja-favorita-sadie/` |
 | qua 02/12 | JÁ BAIXOU? | já agendado no Metricool | `cataki/cartazes/2026-11/2026-12-02-ja-baixou` |
 | qui 03/12 | LISTA DE PRESENTES! | [vídeo](https://raw.githubusercontent.com/appsone26/links-midia/main/cataki/cartazes/2026-12/2026-12-03-lista-de-presentes.mp4) · [imagem](https://raw.githubusercontent.com/appsone26/links-midia/main/cataki/cartazes/2026-12/2026-12-03-lista-de-presentes.png) | Lista de presentes! Monte sua lista de Natal nos favoritos. O Cataki confere o preço de cada presente. 🔍 Siga @cataki.ofertas e o Telegram @catakiofertas. App Store é marca da Apple Inc. Google Play é marca da Google LLC. #Cataki #Natal #publi |
 | sex 04/12 | CONHEÇA O TÁ (reaproveitado de novembro) | [vídeo](https://raw.githubusercontent.com/appsone26/links-midia/main/cataki/cartazes/2026-11/2026-11-07-conheca-o-ta.mp4) · [imagem](https://raw.githubusercontent.com/appsone26/links-midia/main/cataki/cartazes/2026-11/2026-11-07-conheca-o-ta.png) | Conheça o Tá! O farejador de ofertas da Ki e do Ká. No Natal, ele também confere antes. 🔍 Siga @cataki.ofertas e o Telegram @catakiofertas. App Store é marca da Apple Inc. Google Play é marca da Google LLC. #Cataki #Natal #publi |
