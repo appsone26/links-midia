@@ -23,6 +23,6 @@ A sessão das redes sociais pega os vídeos desta pasta para publicar. Cada víd
 ## Vídeos
 | Pasta | Assunto | Situação |
 |---|---|---|
-| `02-sem-cadastro-loja-favorita/` | O que é o Cataki, sem cadastro, todas as lojas, loja favorita | ⛔ **AGUARDANDO**: não publicar ainda (ver o LEIA-ME da pasta) |
+| `02-sem-cadastro-loja-favorita/` | O que é o Cataki, sem cadastro, todas as lojas, loja favorita (Mendoza, refeito em 1080p, vertical e horizontal) | ✅ **LIBERADO pelo Edgard em 15/12** (no YouTube para o Google Ads) |
 | `03-natal-presentes/` | Natal: programe seus presentes, aviso no WhatsApp, lojas e ofertas | ✅ **LIBERADO** para dezembro, até 25/12 |
 | `04-sem-cadastro-loja-favorita-sadie/` | Sem cadastro, compra nas redes e no Telegram, loja favorita (Sadie) | ✅ **LIBERADO pelo Edgard em 01/12**: agendado para 01/12 às 07:05 |
